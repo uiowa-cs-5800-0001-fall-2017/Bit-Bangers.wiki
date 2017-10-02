@@ -5,6 +5,11 @@ We met in class with Aleksey. We mentioned our idea of a game consisting of seve
 
 # 9/28/2017
 We found that many group members were busy and instead of meeting we created a google doc outlining any ideas for level designs that the various members had. We managed to get a fair number of ideas, and seemed to think along a similar theme. 
+Below is a link to the google doc:
+
+https://docs.google.com/document/d/1nG6scUVJRjLiR1YiDDfzvp3QLHBNEmfdFNGp9mwrox0/edit?usp=sharing
+
+
 
 # 10/1/2017
 We met in the senior design lab with the intention of completing the task of formalizing our project requirements and creating a UX wireframe. 
