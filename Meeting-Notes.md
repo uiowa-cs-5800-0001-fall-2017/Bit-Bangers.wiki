@@ -12,4 +12,4 @@ https://docs.google.com/document/d/1nG6scUVJRjLiR1YiDDfzvp3QLHBNEmfdFNGp9mwrox0/
 
 
 # 10/1/2017
-We met in the senior design lab with the intention of completing the task of formalizing our project requirements and creating a UX wireframe. 
+We met in the senior design lab with the intention of completing the task of formalizing our project requirements and creating a UX wireframe. Kyle and Bailey worked on solidifying the requirements, recording them in this wiki page. 
