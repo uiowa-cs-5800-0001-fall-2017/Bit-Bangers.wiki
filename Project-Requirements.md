@@ -17,6 +17,9 @@
 * Timer will keep track of how long it takes the player to complete the tasks
 * leaderboard to keep track of fastest completion 
 * restricted programmatic control of environment (control stays within bounds of the task)
+* Terminal window can be super imposed (pop-up) over the main window. 
+    * can still see programmable objects to be able to select which the player wants to program
+    * when finished programming the objects, close terminal window and push start button on side to execute code.  
 
 
 
