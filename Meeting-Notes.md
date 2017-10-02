@@ -7,4 +7,4 @@ We met in class with the Aleksey. we mentioned our idea of a game consisting of 
 We found that many group members were busy and instead of meeting we created a google doc outlining any ideas for level designs that the various members had. We managed to get a fair number of ideas, and seemed to think along a similar theme. 
 
 # 10/1/2017
-We met in the senior design lab with the intention of completing the task of clarifying our project requirements and creating a UX wireframe.
+We met in the senior design lab with the intention of completing the task of formalizing our project requirements and creating a UX wireframe. 
