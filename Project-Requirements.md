@@ -6,3 +6,7 @@
 * graphics/sprite assets
 * animations/physics
 * immersive sound effects
+* Teaches programming concepts
+     * presentation is fun and interactive
+
+
