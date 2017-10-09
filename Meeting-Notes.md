@@ -13,3 +13,11 @@ https://docs.google.com/document/d/1nG6scUVJRjLiR1YiDDfzvp3QLHBNEmfdFNGp9mwrox0/
 
 # 10/1/2017
 We met in the senior design lab with the intention of completing the task of formalizing our project requirements and creating a UX wireframe. Kyle and Bailey worked on solidifying the requirements, recording them in this wiki page. Rahsin got to work drawing frames for the basic screens of the game.
+
+Week 2 meetings:
+
+# 10/2/2017
+We met with Aleksey during class to discuss our requirements and the UI frames we submitted for the homework. He said that our frames were good and that we seemed to be making good progress. For requirements he mentioned that he would like the ability to save the game at any point while playing. He told us to focus on getting scratch integrated with the engine we are using. He also asked for our requirements to be put under issues on the github page.
+
+# 10/5/2017
+We collaborated on a Google doc to outline our schedule required for the most recent homework. We decided that 2-week sprints with a customer meeting after each would work best. The first sprint will focus on the back end. The second will focus on UI design. The third will finalize the UI and add more levels, and the fourth will be for enhance the features and smooth out the product for final release.
