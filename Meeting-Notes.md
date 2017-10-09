@@ -21,3 +21,5 @@ We met with Aleksey during class to discuss our requirements and the UI frames w
 
 ## 10/5/2017
 We collaborated on a Google doc to outline our schedule required for the most recent homework. We decided that 2-week sprints with a customer meeting after each would work best. The first sprint will focus on the back end. The second will focus on UI design. The third will finalize the UI and add more levels, and the fourth will be for enhance the features and smooth out the product for final release.
+
+https://docs.google.com/document/d/1MdkBDgXLPXMujvU8yfftkVMMualTecJZqQZJ2q_ERwg/edit?ts=59d66ade
