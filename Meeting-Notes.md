@@ -23,3 +23,16 @@ We met with Aleksey during class to discuss our requirements and the UI frames w
 We collaborated on a Google doc to outline our schedule required for the most recent homework. We decided that 2-week sprints with a customer meeting after each would work best. The first sprint will focus on the back end. The second will focus on UI design. The third will finalize the UI and add more levels, and the fourth will be for enhance the features and smooth out the product for final release.
 
 https://docs.google.com/document/d/1MdkBDgXLPXMujvU8yfftkVMMualTecJZqQZJ2q_ERwg/edit?ts=59d66ade
+
+# Week 3 meetings:
+
+## 10/9-23/2017
+We decided that due to scheduling troubles that we would spend time individually getting accustomed to the Blockly API and the game engine.
+
+# Week 4 meetings:
+
+## 10/17/2017
+Harrison got a working model ready for execution of scratch block code, and consulted the group on our thoughts.
+
+## 10/18/2017
+Kyle and Rahsin met to work on graphics. Rahsin presented an animated sprite of a robot ton be used for the game.
