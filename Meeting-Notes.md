@@ -35,4 +35,9 @@ We decided that due to scheduling troubles that we would spend time individually
 Harrison got a working model ready for execution of scratch block code, and consulted the group on our thoughts.
 
 ## 10/18/2017
-Kyle and Rahsin met to work on graphics. Rahsin presented an animated sprite of a robot ton be used for the game.
+Kyle and Rahsin met to work on graphics. Rahsin presented an animated sprite of a robot to be used for the game.
+
+# Week 5 meetings:
+
+## 10/25/2017
+The group met and discussed level design. We are using Tiled map editor to draw and create collision for levels. Being already somewhat familiar with Tiled, Rahsin gave a quick demo on how to draw and add collision layers to a map using the program. We concluded that we need work on several things at this point. Some will work on building Blockly function blocks to be used in game, some will draw graphics to be used to draw levels, and others will work on actual level design. 
