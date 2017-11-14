@@ -49,4 +49,5 @@ The group met in the Engineering building commons to work and discuss the projec
 
 # Week 8 meetings:
 
-## Rahsin and I (Bailey) met with Aleksey shortly after class to show the current state of the project. He said he is looking forward to seeing this game fully fleshed out. He commented on the usability of the blockly terminal, asking if we could just pin it statically to the side of the game window. He also commented on the game window size saying that it should be fit to the screen instead of its currently scrolling state.
+## 10/13/2017
+Rahsin and I (Bailey) met with Aleksey shortly after class to show the current state of the project. He said he is looking forward to seeing this game fully fleshed out. He commented on the usability of the blockly terminal, asking if we could just pin it statically to the side of the game window. He also commented on the game window size saying that it should be fit to the screen instead of its currently scrolling state.
