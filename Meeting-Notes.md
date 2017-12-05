@@ -42,7 +42,21 @@ Kyle and Rahsin met to work on graphics. Rahsin presented an animated sprite of 
 ## 10/25/2017
 The group met and discussed level design. We are using Tiled map editor to draw and create collision for levels. Being already somewhat familiar with Tiled, Rahsin gave a quick demo on how to draw and add collision layers to a map using the program. We concluded that we need work on several things at this point. Some will work on building Blockly function blocks to be used in game, some will draw graphics to be used to draw levels, and others will work on actual level design.
 
+## 10/26/2017
+At this point we believe that maps and custom blockly blocks. Seems like easy work ahead.
+
+# Week 6 meetings:
+
+## 10/1/2017
+Work begins on movement functionality of the robot.
+
+## 10/5/2017
+Kyle realizes that in order to smooth the movement of the robot walk and jump we will need to use "tweens". These will finish the basic functionality of the move and jump blocks
+
 # Week 7 meetings:
+
+## 11/6/2017
+Work on the "tweens" for the animations is complete and we can begin testing the solvability of our currently implemented maps.
 
 ## 11/9/2017
 The group met in the Engineering building commons to work and discuss the project. Kyle showed us the work he had done on custom blocks for sprite movement and also improved the usability of them. The walk block has an issue where it will not stop trying to move when it hits a wall. Also the jump block was not moving the sprite forward, and when this was fixed it would execute the forward move too fast to get over an obstacles. This was quickly fixed by adding a short pause between jumping and moving forward. Rahsin and Jon worked on drawing up a couple of future levels.
@@ -53,6 +67,9 @@ The group met in the Engineering building commons to work and discuss the projec
 Rahsin and I (Bailey) met with Aleksey shortly after class to show the current state of the project. He said he is looking forward to seeing this game fully fleshed out. He commented on the usability of the blockly terminal, asking if we could just pin it statically to the side of the game window. He also commented on the game window size saying that it should be fit to the screen instead of its currently scrolling state.
 
 # Week 9 meetings:
+
+## 11/14/2017
+The group discussed how we were proceeding over messenger. We decided that we need more maps, a way to view the whole level, level transitions, sprites, blockly tab for each object that can be manipulated, and instructions for the levels.
 
 ## 11/17/2017
 The group touched base over messenger. Work had been done on an instruction window editable for each level. Kyle worked on fixing action queues. Everyone else was working on the final maps.
