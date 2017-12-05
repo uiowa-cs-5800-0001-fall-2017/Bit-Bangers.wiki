@@ -49,5 +49,26 @@ The group met in the Engineering building commons to work and discuss the projec
 
 # Week 8 meetings:
 
-## 10/13/2017
+## 11/13/2017
 Rahsin and I (Bailey) met with Aleksey shortly after class to show the current state of the project. He said he is looking forward to seeing this game fully fleshed out. He commented on the usability of the blockly terminal, asking if we could just pin it statically to the side of the game window. He also commented on the game window size saying that it should be fit to the screen instead of its currently scrolling state.
+
+# Week 9 meetings:
+
+## 11/17/2017
+The group touched base over messenger. Work had been done on an instruction window editable for each level. Kyle worked on fixing action queues. Everyone else was working on the final maps.
+
+# Week 10 meetings:
+
+## 11/22/2017
+Kyle and Harrison discussed and completed the implementation of the action queue system. Everyone else continued working on maps.
+
+# Week 11 meetings:
+
+## 11/27/2017
+Commence panic. With the project due Monday the group scrambles to get the project in working order. We discuss what we need to have a decently operating product. Maps get added, camera views get tweaked. Everything begins to come together.
+
+## 11/29/2017
+Rahsin adds the platform and gate sprites. Work begins on adding level transitioning.
+
+## 11/29 onward
+Level transtions are placed. Maps are loadable and solvable(one way or another). The project is at least able to be demonstrated.
